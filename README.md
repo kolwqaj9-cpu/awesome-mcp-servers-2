@@ -359,6 +359,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
+- <img src="https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/icon.png" height="14"/> [Determination Data Risk Desk](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk) - Zero-upload public-registry statutory risk screening (federal TRO/Schedule-A, EPA/OSHA, FDA, ERISA Form 5500, UK insolvency, cross-border LEI/UCC liens) over a remote MCP server; Non-FCRA, zero natural-person PII
+
 <br />
 
 ## 🤝 <a name="ai-services"></a>AI Services
